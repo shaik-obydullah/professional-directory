@@ -13,7 +13,7 @@ A full-stack professional directory and résumé builder built with **CodeIgnite
 - Profile photo upload with automatic thumbnail generation
 - Downloadable CV as a PDF via TCPDF
 - CSRF protection on all POST requests and an auth filter guarding the dashboard
-- Transparent upgrade of legacy plain-text passwords to `password_hash()` on successful login
+- Transparent upgrade of existing plain-text passwords to `password_hash()` on successful login
 
 ## Tech stack
 
@@ -212,7 +212,7 @@ tests/               PHPUnit tests
 
 - All POST forms include `csrf_field()`; the CSRF filter is enabled globally.
 - The `auth` filter alias protects every `/dashboard` route.
-- Passwords are hashed with `password_hash()`; legacy plain-text values are upgraded on login.
+- Passwords are hashed with `password_hash()`; existing plain-text values are upgraded on login.
 - Keep `.env`, the SQLite database and uploaded user data out of version control.
 
 ## Testing
