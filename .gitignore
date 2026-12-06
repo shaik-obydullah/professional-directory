@@ -3,6 +3,8 @@
 #-------------------------
 # Local-only reference material (DB dump + design source). Never commit.
 /docs/
+# Original CodeIgniter 3 application, kept locally only.
+/legacy/
 
 #-------------------------
 # Operating Specific Junk Files

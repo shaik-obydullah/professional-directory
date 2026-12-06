@@ -2,7 +2,7 @@
 
 A professional directory built with **CodeIgniter 4.7.6**. The UI is based on a
 private design reference that is kept locally and is not tracked in Git. The
-original CodeIgniter 3 application is preserved under `legacy/` for reference.
+original CodeIgniter 3 application is also kept locally only and is not tracked.
 
 ## Features
 
@@ -101,7 +101,6 @@ app/
 public/
   assets/design/     Theme CSS/JS/images/fonts
   media_library/     Uploaded profile images
-legacy/              Original CodeIgniter 3 application
 writable/            Logs, cache, sessions, SQLite database
 ```
 
