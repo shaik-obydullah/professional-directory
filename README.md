@@ -1,8 +1,8 @@
 # Proffbd — Professional Directory
 
-A professional directory built with **CodeIgniter 4.7.6** and the UI theme from
-`docs/Design Files`. The original CodeIgniter 3 application is preserved under
-`legacy/` for reference.
+A professional directory built with **CodeIgniter 4.7.6**. The UI is based on a
+private design reference that is kept locally and is not tracked in Git. The
+original CodeIgniter 3 application is preserved under `legacy/` for reference.
 
 ## Features
 
@@ -99,10 +99,9 @@ app/
   Services/          EmailService, RecaptchaService, CvService
   Views/             layouts, partials, home, auth, dashboard
 public/
-  assets/design/     Theme CSS/JS/images/fonts from docs/Design Files
+  assets/design/     Theme CSS/JS/images/fonts
   media_library/     Uploaded profile images
 legacy/              Original CodeIgniter 3 application
-docs/Design Files/   UI reference files
 writable/            Logs, cache, sessions, SQLite database
 ```
 

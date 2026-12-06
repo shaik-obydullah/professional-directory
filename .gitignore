@@ -1,4 +1,10 @@
 #-------------------------
+# Private Local Files
+#-------------------------
+# Local-only reference material (DB dump + design source). Never commit.
+/docs/
+
+#-------------------------
 # Operating Specific Junk Files
 #-------------------------
 
