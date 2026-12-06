@@ -1,0 +1,56 @@
+#--------------------------------------------------------------------
+# Proffbd — CodeIgniter 4 environment template
+#
+# Copy this file to `.env` and adjust the values for your machine.
+#   cp env .env
+#--------------------------------------------------------------------
+
+#--------------------------------------------------------------------
+# ENVIRONMENT
+#--------------------------------------------------------------------
+CI_ENVIRONMENT = development
+
+#--------------------------------------------------------------------
+# APP
+#--------------------------------------------------------------------
+app.baseURL = 'http://localhost:8080/'
+app.indexPage = ''
+app.forceGlobalSecureRequests = false
+
+#--------------------------------------------------------------------
+# DATABASE
+# Defaults to a zero-config SQLite database in writable/.
+# For MySQL, comment the SQLite lines and uncomment the MySQL block.
+#--------------------------------------------------------------------
+database.default.DBDriver = SQLite3
+database.default.database = database.sqlite
+
+# database.default.hostname = localhost
+# database.default.database = dev_professional_directory
+# database.default.username = root
+# database.default.password =
+# database.default.DBDriver = MySQLi
+# database.default.port = 3306
+
+#--------------------------------------------------------------------
+# EMAIL
+# With the default "mail" protocol the verification code is written to
+# writable/logs/ instead of being sent. Configure SMTP for real email.
+#--------------------------------------------------------------------
+email.fromEmail = 'support@proffbd.com'
+email.fromName = 'Proffbd'
+# email.protocol = smtp
+# email.SMTPHost = smtp.example.com
+# email.SMTPUser = user@example.com
+# email.SMTPPass = secret
+# email.SMTPPort = 587
+# email.SMTPCrypto = tls
+
+#--------------------------------------------------------------------
+# GOOGLE RECAPTCHA (optional)
+# Disabled by default so the app works locally without Google keys.
+# Set enabled = true and provide valid keys before going live.
+#--------------------------------------------------------------------
+recaptcha.siteKey = ''
+recaptcha.secretKey = ''
+recaptcha.enabled = false
